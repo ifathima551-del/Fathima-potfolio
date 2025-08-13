@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fathima Isbah - Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #000;
+    color: #fff;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* Animated background */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: radial-gradient(circle at 20% 30%, rgba(0,255,204,0.15), transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(255,0,150,0.15), transparent 40%);
+    animation: moveBg 12s infinite alternate ease-in-out;
+    z-index: -2;
+}
+@keyframes moveBg {
+    0% { background-position: 20% 30%, 80% 70%; }
+    100% { background-position: 30% 40%, 70% 60%; }
+}
+
+/* Floating neon particles */
+.particles {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+.particle {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(0,255,204,0.5);
+    animation: float 10s infinite;
+}
+@keyframes float {
+    0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+}
+
+/* Neon text glow */
+h1, h2, nav a {
+    color: #00ffcc;
+    text-shadow: 0 0 5px #00ffcc, 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+}
+
+/* Navbar */
+nav {
+    background: rgba(0,0,0,0.7);
+    padding: 15px 0;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+    backdrop-filter: blur(5px);
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+/* Section styling */
+section {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: auto;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.home {
+    text-align: center;
+    padding-top: 100px;
+}
+.home h1 {
+    font-size: 2.5rem;
+}
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00ffcc33;
+    transition: 0.4s;
+    backdrop-filter: blur(4px);
+}
+.card:hover {
+    box-shadow: 0 0 20px #00ffcc;
+    transform: scale(1.03);
+}
+ul {
+    list-style: none;
+}
+ul li {
+    padding: 8px 0;
+}
+
+/* Contact Links */
+.contact a {
+    color: #00ffcc;
+    text-decoration: none;
+}
+.contact a:hover {
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+/* Footer */
+footer {
+    background: rgba(0,0,0,0.7);
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    backdrop-filter: blur(5px);
+}
+</style>
+</head>
+<body>
+
+<!-- Particle container -->
+<div class="particles"></div>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="home">
+    <h1>Hi, I'm Fathima Isbah</h1>
+    <p>Student at Yenepoya Deemed to be University | Passionate & Creative</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>Hello! My name is <strong>Fathima Isbah</strong>. I am currently in my 1st year at Yenepoya Deemed to be University, Mangalore, Karnataka. 
+        I am a highly motivated individual with great communication and time management skills. I have participated in many singing competitions during my school years 
+        and have received several certificates for various extra-curricular activities.</p>
+        <p>Height: 5'5" | Weight: 45 kg</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+        <ul>
+            <li>Communication Skills</li>
+            <li>Time Management</li>
+            <li>Languages: English, Hindi, Urdu, Basic Kannada</li>
+        </ul>
+    </div>
+</section>
+
+<section id="hobbies">
+    <h2>Hobbies & Interests</h2>
+    <div class="card">
+        <ul>
+            <li>Chess</li>
+            <li>Singing</li>
+            <li>Dancing</li>
+            <li>Sketching</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: <a href="mailto:ifathima551@gmail.com">ifathima551@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919945170922">9945170922</a></p>
+        <p>Location: Mangalore, Karnataka</p>
+        <p>GitHub: <a href="https://github.com/ifathima551-del" target="_blank">github.com/ifathima551-del</a></p>
+        <p>Instagram: @isblahblahh</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Fathima Isbah | All Rights Reserved</p>
+</footer>
+
+<script>
+// Fade-in on scroll
+const sections = document.querySelectorAll('section');
+window.addEventListener('scroll', () => {
+    const trigger = window.innerHeight / 1.3;
+    sections.forEach(section => {
+        const top = section.getBoundingClientRect().top;
+        if (top < trigger) {
+            section.classList.add('show');
+        }
+    });
+});
+
+// Create particles
+const particlesContainer = document.querySelector('.particles');
+for (let i = 0; i < 25; i++) {
+    const particle = document.createElement('div');
+    particle.classList.add('particle');
+    particle.style.width = particle.style.height = `${Math.random() * 6 + 4}px`;
+    particle.style.left = `${Math.random() * 100}%`;
+    particle.style.animationDuration = `${Math.random() * 8 + 5}s`;
+    particle.style.background = Math.random() > 0.5 ? 'rgba(0,255,204,0.5)' : 'rgba(255,0,150,0.5)';
+    particlesContainer.appendChild(particle);
+}
+</script>
+
+</body>
+</html>
